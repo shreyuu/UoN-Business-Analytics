@@ -85,3 +85,7 @@ Dissertation/driftDatasets/
 # Dependencies for Dissertation/scripts/sync-notion-plan.mjs (otherwise caught by *.json)
 !Dissertation/package.json
 !Dissertation/package-lock.json
+
+# Public, cleaned copy of the knowledge graph (rebuilt by graphify-out/publish_public_graph.py)
+!knowledge-graph/graph.json
+!knowledge-graph/graph.html
